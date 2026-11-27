@@ -1,0 +1,8 @@
+{
+  "appId": "com.infinitereader.offline",
+  "appName": "Infinite Reader",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}

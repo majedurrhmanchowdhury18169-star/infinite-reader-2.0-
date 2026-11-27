@@ -1,0 +1,17 @@
+{
+  "name": "infinite-reader-offline",
+  "version": "1.0.0",
+  "description": "Offline & Ad-Free PDF Reader, Scanner & Tools",
+  "scripts": {
+    "build": "echo 'Static www ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/camera": "^6.0.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/filesystem": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
